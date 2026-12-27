@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pirates: Space Voyage - Privacy Policy | Pravila Privatnosti</title>
+    <meta name="description" content="Official Privacy Policy for Pirates: Space Voyage Android game (com.mouse.piratesspacevoyage). 100% offline, zero personal data collected, no ads, no tracking.">
+    <link rel="icon" type="image/png" href="icon.png">
+    <style>
+        :root {
+            --primary: #0ea5e9;
+            --primary-dark: #0b162d;
+            --primary-light: #e0f2fe;
+            --accent: #f0c869;
+            --bg: #f1f5f9;
+            --card-bg: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+            --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.12), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+            --radius: 16px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            line-height: 1.65;
+            padding-bottom: 60px;
+        }
+
+        header {
+            background: linear-gradient(135deg, #060b18 0%, #0d213f 55%, #164873 100%);
+            color: white;
+            padding: 48px 20px 40px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+
+        .lang-switch-container {
+            position: absolute;
+            top: 16px;
+            right: 20px;
+            display: flex;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(8px);
+            padding: 4px;
+            border-radius: 30px;
+            border: 1px solid rgba(56, 189, 248, 0.35);
+        }
+
+        .lang-btn {
+            background: transparent;
+            border: none;
+            color: white;
+            padding: 6px 14px;
+            font-size: 14px;
+            font-weight: 600;
+            border-radius: 20px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .lang-btn.active {
+            background: white;
+            color: #0b162d;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+        }
+
+        .header-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .app-icon {
+            width: 88px;
+            height: 88px;
+            border-radius: 20px;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.45);
+            margin-bottom: 16px;
+            background: #0b162d;
+            display: inline-block;
+            vertical-align: middle;
+            border: 3px solid rgba(240, 200, 105, 0.9);
+            object-fit: cover;
+        }
+
+        h1 {
+            font-size: 34px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            margin-bottom: 6px;
+        }
+
+        .subtitle {
+            font-size: 17px;
+            opacity: 0.92;
+            margin-bottom: 18px;
+        }
+
+        .meta-tags {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255, 255, 255, 0.16);
+            color: white;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 500;
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(56, 189, 248, 0.25);
+        }
+
+        .badge.highlight {
+            background: #10b981;
+            border-color: #10b981;
+            color: white;
+            font-weight: 700;
+        }
+
+        .container {
+            max-width: 840px;
+            margin: -24px auto 0;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            padding: 36px 32px;
+            box-shadow: var(--shadow-lg);
+            border: 1px solid var(--border);
+            margin-bottom: 24px;
+        }
+
+        .quick-summary {
+            background: #ecfdf5;
+            border: 1px solid #a7f3d0;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        .quick-summary h3 {
+            color: #065f46;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 18px;
+        }
+
+        .quick-summary ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .quick-summary li {
+            padding: 6px 0;
+            color: #047857;
+            font-size: 15px;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .quick-summary li::before {
+            content: "✓";
+            font-weight: bold;
+            color: #059669;
+        }
+
+        .section {
+            margin-bottom: 32px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .section:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        h2 {
+            font-size: 22px;
+            color: var(--text-main);
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            letter-spacing: -0.3px;
+        }
+
+        h2 .section-num {
+            background: var(--primary-light);
+            color: var(--primary-dark);
+            width: 32px;
+            height: 32px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            font-size: 14px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        p {
+            margin-bottom: 14px;
+            color: #334155;
+            font-size: 15.5px;
+        }
+
+        ul {
+            padding-left: 24px;
+            margin-bottom: 16px;
+            color: #334155;
+        }
+
+        li {
+            margin-bottom: 8px;
+            font-size: 15px;
+        }
+
+        .highlight-box {
+            background: #f0f9ff;
+            border-left: 4px solid var(--primary);
+            padding: 16px;
+            border-radius: 0 8px 8px 0;
+            margin: 16px 0;
+            font-size: 15px;
+            color: #0b162d;
+        }
+
+        .contact-card {
+            background: #f1f5f9;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 16px;
+            border: 1px solid var(--border);
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 10px;
+            font-size: 15px;
+        }
+
+        .contact-item:last-child {
+            margin-bottom: 0;
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            color: var(--text-muted);
+            font-size: 14px;
+            margin-top: 32px;
+        }
+
+        @media (max-width: 640px) {
+            header {
+                padding: 40px 16px 36px;
+            }
+            .lang-switch-container {
+                position: static;
+                margin: 0 auto 20px;
+                display: inline-flex;
+            }
+            h1 {
+                font-size: 26px;
+            }
+            .card {
+                padding: 24px 18px;
+            }
+            h2 {
+                font-size: 19px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="lang-switch-container">
+        <button class="lang-btn active" id="btn-en" onclick="setLanguage('en')">🇬🇧 English</button>
+        <button class="lang-btn" id="btn-hr" onclick="setLanguage('hr')">🇭🇷 Hrvatski</button>
+    </div>
+
+    <div class="header-content">
+        <img src="icon.png" alt="Pirates: Space Voyage Icon" class="app-icon" onerror="this.style.display='none'">
+        <h1>Pirates: Space Voyage</h1>
+        <p class="subtitle" id="hdr-sub">Privacy Policy | Pravila Privatnosti</p>
+
+        <div class="meta-tags">
+            <span class="badge highlight">✓ Zero Data Collected</span>
+            <span class="badge">🚀 100% Offline</span>
+            <span class="badge">🛡️ No Ads &amp; No Tracking</span>
+            <span class="badge">📦 Package: com.mouse.piratesspacevoyage</span>
+        </div>
+    </div>
+</header>
+
+<main class="container">
+    <div class="card">
+
+        <!-- ENGLISH VERSION -->
+        <div id="lang-en" class="content-lang">
+            <div class="quick-summary">
+                <h3>🛡️ Summary for Players &amp; Google Play</h3>
+                <ul>
+                    <li><strong>No Personal Information:</strong> Pirates: Space Voyage does not collect, record, store externally, or transmit any personal data.</li>
+                    <li><strong>No Tracking or Analytics:</strong> We do not use advertising IDs, analytics SDKs, crash telemetry, or tracking cookies.</li>
+                    <li><strong>100% Offline &amp; Local:</strong> Voyage progress, starships, upgrades, credits/gold, missions, audio levels, and language settings are saved strictly on your device.</li>
+                    <li><strong>Zero Network Permissions:</strong> The app does not request Internet or Network State permissions and requires no camera, microphone, location, or contacts access.</li>
+                    <li><strong>No Ads or In-App Purchases:</strong> Completely free of third-party ad networks, loot boxes, or external links.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-num">1</span> Introduction</h2>
+                <p>Welcome to <strong>Pirates: Space Voyage</strong> (package name: <code>com.mouse.piratesspacevoyage</code>), a 2D single-player space pirate adventure mobile game developed and published by <strong>Green Mouse (Damir Žiher)</strong>. Throughout this policy, "we", "our", and "us" refer to <strong>Green Mouse</strong>. Your privacy is fully respected — this Privacy Policy explains how information is handled when you play the game on Android devices.</p>
+                <div class="highlight-box">
+                    <strong>Core Principle:</strong> Pirates: Space Voyage operates 100% offline. No personal or gameplay data ever leaves your device.
+                </div>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-num">2</span> Information We Do Not Collect</h2>
+                <p>We do <strong>not</strong> collect, store, process, or share any of the following:</p>
+                <ul>
+                    <li>Personally identifiable information (name, email address, phone number, home address, or user accounts).</li>
+                    <li>Device identifiers, Advertising ID (AAID), IP address, MAC address, or precise/approximate GPS location.</li>
+                    <li>Usage analytics, behavioral profiling, gameplay telemetry, or third-party crash logs.</li>
+                    <li>Contacts, photos, media, microphone recordings, or camera data.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-num">3</span> Local Data Stored on Your Device</h2>
+                <p>To save your adventure between sessions, the game stores small JSON files exclusively in the app's private local storage directory (<code>user://</code>) on your device:</p>
+                <ul>
+                    <li><strong>Voyage Save Data (<code>savegame.json</code> &amp; <code>records.json</code>):</strong> Captain level and XP, credits/gold, owned starships, hull and weapon upgrades, cargo inventory, fuel and oxygen reserves, discovered planets and space stations, active and completed contracts, all-time records, and explored star chart sectors.</li>
+                    <li><strong>Preferences (<code>settings.json</code>):</strong> Music, sound effects, and space ambience volume settings, mute toggles, and selected game language.</li>
+                </ul>
+                <p>These files remain strictly on your device and are never uploaded to any server.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-num">4</span> App Permissions</h2>
+                <p>Pirates: Space Voyage requests <strong>no dangerous or sensitive Android permissions</strong> and does <strong>not</strong> request Internet access (<code>android.permission.INTERNET</code> is disabled). The game functions completely offline from installation.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-num">5</span> Third-Party Services, Ads &amp; SDKs</h2>
+                <p>The game does not integrate any third-party advertising networks, social media SDKs, analytics platforms, or external cloud services. There are no in-game advertisements or external tracking libraries.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-num">6</span> Children's Privacy &amp; Safe Play</h2>
+                <p>Pirates: Space Voyage is designed as a safe, self-contained offline game suitable for general audiences and compliant with COPPA and Google Play privacy standards:</p>
+                <ul>
+                    <li><strong>No data collection from children or adults:</strong> Because zero data is collected or transmitted, no personal information from children under 13 (or the applicable age in your country) is ever gathered.</li>
+                    <li><strong>No in-app purchases or ads:</strong> There are no microtransactions, loot boxes, or third-party ads.</li>
+                    <li><strong>No chat or social features:</strong> The game includes no multiplayer chat, forums, or user-generated content sharing.</li>
+                </ul>
+                <p>Parents or guardians with any questions may contact us anytime at <a href="mailto:wakasandro@gmail.com">wakasandro@gmail.com</a>.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-num">7</span> Data Retention &amp; Deletion</h2>
+                <p>Because all save data is stored locally on your device, you have complete control over it and can permanently delete it at any time:</p>
+                <ul>
+                    <li>Tap <strong>"Delete Saved Voyage"</strong> inside the in-game <em>Settings</em> menu.</li>
+                    <li>Clear app storage in Android settings: <em>Settings &rarr; Apps &rarr; Pirates: Space Voyage &rarr; Storage &rarr; Clear Data</em>.</li>
+                    <li>Uninstall the game from your device, which automatically removes all local save files.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-num">8</span> International Privacy Rights (GDPR &amp; CCPA)</h2>
+                <p>Pirates: Space Voyage respects user rights under the European Union General Data Protection Regulation (GDPR) and the California Consumer Privacy Act (CCPA / CPRA).</p>
+                <p>Because we do not collect, process, store externally, or sell any personal data, there is no personal data held by us for access, portability, or third-party sale.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-num">9</span> Changes to This Privacy Policy</h2>
+                <p>We may update this Privacy Policy from time to time if new features are added to the game or to reflect legal requirements. Any updates will be published on this page with an updated effective date.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-num">10</span> Contact Information</h2>
+                <p>If you have any questions, suggestions, or concerns about this Privacy Policy, please contact us:</p>
+                <div class="contact-card">
+                    <div class="contact-item">
+                        <strong>Developer / Publisher:</strong> Green Mouse
+                    </div>
+                    <div class="contact-item">
+                        <strong>Legal Representative:</strong> Damir Žiher
+                    </div>
+                    <div class="contact-item">
+                        <strong>Application:</strong> Pirates: Space Voyage (<code>com.mouse.piratesspacevoyage</code>)
+                    </div>
+                    <div class="contact-item">
+                        <strong>Email:</strong> <a href="mailto:wakasandro@gmail.com">wakasandro@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Repository:</strong> <a href="https://github.com/dziher11/PiratesSpace" target="_blank" rel="noopener">https://github.com/dziher11/PiratesSpace</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Effective Date:</strong> December 27, 2026
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CROATIAN VERSION -->
+        <div id="lang-hr" class="content-lang" style="display: none;">
+            <div class="quick-summary">
+                <h3>🛡️ Sažetak za igrače i Google Play</h3>
+                <ul>
+                    <li><strong>Bez osobnih podataka:</strong> Pirates: Space Voyage ne prikuplja, ne snima niti šalje ikakve osobne podatke.</li>
+                    <li><strong>Bez praćenja i analitike:</strong> Ne koristimo oglašivačke ID-ove, analitičke SDK-ove ni kolačiće za praćenje.</li>
+                    <li><strong>100% izvanmrežno (Offline):</strong> Napredak putovanja, svemirski brodovi, nadogradnje, krediti/zlato, misije, zvuk i jezik spremaju se isključivo lokalno na vašem uređaju.</li>
+                    <li><strong>Bez mrežnih i osjetljivih dozvola:</strong> Aplikacija uopće ne traži pristup internetu, lokaciji, kameri, mikrofonu niti kontaktima.</li>
+                    <li><strong>Bez oglasa i skrivenih troškova:</strong> Igra ne sadrži oglase trećih strana niti kupnje unutar aplikacije.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-num">1</span> Uvod</h2>
+                <p>Dobrodošli u <strong>Pirates: Space Voyage</strong> (identifikator paketa: <code>com.mouse.piratesspacevoyage</code>), 2D svemirsku gusarsku avanturističku igru za Android uređaje koju je razvio i objavio <strong>Green Mouse (Damir Žiher)</strong> na trgovini Google Play. Vaša privatnost nam je iznimno važna — ova Pravila privatnosti objašnjavaju kako se podaci obrađuju tijekom igranja.</p>
+                <div class="highlight-box">
+                    <strong>Osnovno načelo:</strong> Pirates: Space Voyage radi 100% izvanmrežno (offline). Nikakvi osobni podaci niti podaci o igranju nikada ne napuštaju vaš uređaj.
+                </div>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-num">2</span> Podaci koje ne prikupljamo</h2>
+                <p><strong>Ne</strong> prikupljamo, ne pohranjujemo na vanjske poslužitelje i ne dijelimo nijedan od sljedećih podataka:</p>
+                <ul>
+                    <li>Osobne podatke (ime, e-mail adresu, telefonski broj, adresu ili korisničke račune).</li>
+                    <li>Identifikatore uređaja, oglašivački ID (AAID), IP adresu, MAC adresu ili GPS lokaciju.</li>
+                    <li>Statistiku korištenja, bihevioralno profiliranje, telemetriju igranja ili vanjske izvještaje o rušenju.</li>
+                    <li>Kontakte, fotografije, multimediju, zapise mikrofona ili kamere.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-num">3</span> Lokalni podaci na vašem uređaju</h2>
+                <p>Radi spremanja vašeg napretka između igranja, igra pohranjuje male JSON datoteke isključivo u privatnoj lokalnoj memoriji aplikacije (<code>user://</code>) na vašem uređaju:</p>
+                <ul>
+                    <li><strong>Napredak putovanja (<code>savegame.json</code> i <code>records.json</code>):</strong> razina i XP kapetana, zlato, kupljeni svemirski brodovi, nadogradnje, teret, zalihe goriva i kisika, otkriveni planeti i svemirske stanice, aktivni i završeni ugovori, rekordi te istraženi sektori zvjezdane karte.</li>
+                    <li><strong>Postavke (<code>settings.json</code>):</strong> glasnoća i uključivanje/isključivanje glazbe, zvučnih efekata i svemirskog ambijenta te odabrani jezik igre.</li>
+                </ul>
+                <p>Ove datoteke ostaju isključivo na vašem telefonu ili tabletu i nikada se ne šalju na internet.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-num">4</span> Dozvole aplikacije</h2>
+                <p>Pirates: Space Voyage <strong>ne traži nikakve osjetljive Android dozvole</strong> niti dozvolu za pristup internetu (<code>android.permission.INTERNET</code> je onemogućen). Igra u potpunosti radi bez internetske veze.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-num">5</span> Usluge trećih strana, oglasi i SDK-ovi</h2>
+                <p>Igra ne integrira nikakve oglašivačke mreže, društvene mreže, analitičke alate niti vanjske usluge u oblaku. U igri nema oglasa trećih strana niti biblioteka za praćenje korisnika.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-num">6</span> Privatnost djece i sigurno igranje</h2>
+                <p>Pirates: Space Voyage osmišljena je kao sigurna, potpuno zatvorena offline igra u skladu sa standardima COPPA i pravilima Google Playa:</p>
+                <ul>
+                    <li><strong>Bez prikupljanja podataka:</strong> Budući da se nikakvi podaci ne prikupljaju niti šalju, osobni podaci djece mlađe od 13 godina (ili druge dobne granice prema lokalnim propisima) nikada se ne prikupljaju.</li>
+                    <li><strong>Bez oglasa i kupnji unutar aplikacije:</strong> Igra ne sadrži oglase, mikrotransakcije ni kutije slučajnih nagrada (loot boxes).</li>
+                    <li><strong>Bez društvenih mreža i dopisivanja:</strong> Igra ne nudi chat, forume niti integracije s društvenim mrežama.</li>
+                </ul>
+                <p>Roditelji i skrbnici koji imaju bilo kakva pitanja o našim praksama privatnosti mogu nas u svakom trenutku kontaktirati na <a href="mailto:wakasandro@gmail.com">wakasandro@gmail.com</a>.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-num">7</span> Zadržavanje i brisanje podataka</h2>
+                <p>Budući da se svi podaci nalaze isključivo na vašem telefonu ili tabletu, imate potpunu kontrolu nad njima. Podatke možete trajno obrisati u bilo kojem trenutku:</p>
+                <ul>
+                    <li>Pritiskom na gumb <strong>"Obriši spremljenu igru"</strong> unutar izbornika <em>Postavke</em> u samoj igri.</li>
+                    <li>Brisanjem podataka aplikacije u postavkama telefona: <em>Postavke &rarr; Aplikacije &rarr; Pirates: Space Voyage &rarr; Pohrana &rarr; Obriši podatke</em>.</li>
+                    <li>Deinstalacijom igre s vašeg uređaja, čime se automatski uklanjaju sve lokalne datoteke.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-num">8</span> Međunarodna prava na privatnost (GDPR i CCPA)</h2>
+                <p>Pirates: Space Voyage poštuje prava korisnika prema Općoj uredbi o zaštiti podataka (GDPR) u EU-u te kalifornijskom zakonu o zaštiti privatnosti potrošača (CCPA / CPRA).</p>
+                <p>S obzirom na to da ne prikupljamo, ne obrađujemo i ne prodajemo nikakve osobne podatke, ne postoje podaci koji bi bili predmet uvida, ispravka, prijenosa ili prodaje trećim stranama.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-num">9</span> Izmjene ovih Pravila privatnosti</h2>
+                <p>Zadržavamo pravo povremenog ažuriranja ovih Pravila privatnosti radi usklađivanja s novim značajkama igre ili zakonskim propisima. Sve promjene bit će objavljene na ovoj stranici uz ažurirani datum stupanja na snagu.</p>
+            </div>
+
+            <div class="section">
+                <h2><span class="section-num">10</span> Kontakt podaci</h2>
+                <p>Za sva pitanja, prijedloge ili pojašnjenja u vezi s ovim Pravilima privatnosti slobodno nas kontaktirajte:</p>
+                <div class="contact-card">
+                    <div class="contact-item">
+                        <strong>Razvojni programer / Izdavač:</strong> Green Mouse
+                    </div>
+                    <div class="contact-item">
+                        <strong>Pravni zastupnik:</strong> Damir Žiher
+                    </div>
+                    <div class="contact-item">
+                        <strong>Aplikacija:</strong> Pirates: Space Voyage (<code>com.mouse.piratesspacevoyage</code>)
+                    </div>
+                    <div class="contact-item">
+                        <strong>E-mail:</strong> <a href="mailto:wakasandro@gmail.com">wakasandro@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Repozitorij:</strong> <a href="https://github.com/dziher11/PiratesSpace" target="_blank" rel="noopener">https://github.com/dziher11/PiratesSpace</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>Datum stupanja na snagu:</strong> 27. prosinca 2026.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</main>
+
+<footer>
+    <p>&copy; 2026 Green Mouse &bull; Pirates: Space Voyage (com.mouse.piratesspacevoyage) Privacy Policy</p>
+</footer>
+
+<script>
+    function setLanguage(lang) {
+        const enContent = document.getElementById('lang-en');
+        const hrContent = document.getElementById('lang-hr');
+        const btnEn = document.getElementById('btn-en');
+        const btnHr = document.getElementById('btn-hr');
+        const hdrSub = document.getElementById('hdr-sub');
+
+        if (lang === 'hr') {
+            enContent.style.display = 'none';
+            hrContent.style.display = 'block';
+            btnHr.classList.add('active');
+            btnEn.classList.remove('active');
+            hdrSub.textContent = 'Pravila Privatnosti (Privacy Policy)';
+            document.documentElement.lang = 'hr';
+        } else {
+            enContent.style.display = 'block';
+            hrContent.style.display = 'none';
+            btnEn.classList.add('active');
+            btnHr.classList.remove('active');
+            hdrSub.textContent = 'Privacy Policy | Pravila Privatnosti';
+            document.documentElement.lang = 'en';
+        }
+    }
+
+    (function() {
+        const userLang = (navigator.language || navigator.userLanguage || '').toLowerCase();
+        if (userLang.startsWith('hr') || userLang.startsWith('bs') || userLang.startsWith('sr')) {
+            setLanguage('hr');
+        } else {
+            setLanguage('en');
+        }
+    })();
+</script>
+
+</body>
+</html>
